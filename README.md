@@ -1,31 +1,41 @@
-# TERMUX:API — Analog Horror
+# termux
 
-A tiny found-footage horror project that uses the real Termux:API commands
-running on a real Android phone. No jump scares. Just the sensors, doing
-their job, slightly too well.
+Everything from one long session on a Realme phone running Termux, a PRoot
+Debian rootfs, and a terminal that refuses to stay boring.
 
-## Contents
+The repo is organized by what things actually are:
 
-- `episodes/ep01-the-seance.md` — Episode 1, performed live on the device.
-- `scripts/seance.sh` — the "séance": battery, sensors, clipboard, toast.
-- `setup/termux-notes.md` — what the phone actually is and how to install.
-
-## The premise
-
-Termux:API exposes the phone's sensors to the shell. Battery temperature,
-proximity, "palm_detect", "pickup", "chop", clipboard, camera. That is a
-horror story on its own. This repo just writes it down.
-
-## Run the séance
-
-```bash
-bash scripts/seance.sh
+```
+guides/    how-tos for this setup
+scripts/   runnable helpers
+fiction/   the Termux:API analog horror
+android/   the abandoned APK attempt
 ```
 
-It prints three numbered readings and fires a toast. Nothing is sent
-anywhere. Everything stays on the device.
+## Start here
 
-## Content note
+- New to this phone? Read `guides/01-who-am-i.md`.
+- Editor keeps opening something broken? `guides/02-fixing-the-editor.md`.
+- Want the short version of the mess: `guides/03-markdown-tutorial.md`.
+- Want the scary version: `fiction/ep01-the-seance.md`.
+- Wondering what happened to the APK: `android/apk-attempt.md`.
 
-Fiction. The commands are real, the dread is manufactured. Do not run the
-camera, microphone, or SMS commands on people who did not agree to it.
+## Quick facts
+
+```
+OS       Debian 13 (trixie) inside PRoot
+Kernel   6.17.0-PRoot-Distro aarch64
+Host     Android 16, Realme RMX5250
+Shell    bash, prompt ~ $ (Termux) or # (proot)
+```
+
+`whoami` prints `root`. It is lying. The kernel says uid `10317`.
+
+## Scripts
+
+```bash
+bash scripts/seance.sh     # read-only Termux:API "séance"
+sh   scripts/oc.sh         # launch OpenCode with a working editor
+```
+
+Nothing here phones home. The fiction stays fiction.
