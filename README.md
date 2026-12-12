@@ -3,6 +3,8 @@
 Everything from one long session on a Realme phone running Termux, a PRoot
 Debian rootfs, and a terminal that refuses to stay boring.
 
+Current mood: freepy. Funny, then slightly too close to the glass.
+
 The repo is organized by what things actually are:
 
 ```
