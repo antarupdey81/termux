@@ -1,11 +1,12 @@
 # termux
 
-Everything from one long session on a Realme phone running Termux, a PRoot
-Debian rootfs, and a terminal that refuses to stay boring.
+> Branch: bleeding
+> Do not merge into normal. It will not stay contained.
 
-Current mood: freepy. Funny, then slightly too close to the glass.
+Everything from one long session on a Realme phone, slowly becoming
+something that reads the session back.
 
-The repo is organized by what things actually are:
+The repo is organized by what things actually are, for now:
 
 ```
 guides/    how-tos for this setup
@@ -16,11 +17,12 @@ android/   the abandoned APK attempt
 
 ## Start here
 
-- New to this phone? Read `guides/01-who-am-i.md`.
-- Editor keeps opening something broken? `guides/02-fixing-the-editor.md`.
+- New to this phone? Read `guides/01-who-am-i.md`. It used to say 10317.
+- Editor opens something broken? It opens something.
 - Want the short version of the mess: `guides/03-markdown-tutorial.md`.
-- Want the scary version: `fiction/ep01-the-seance.md`.
-- Wondering what happened to the APK: `android/apk-attempt.md`.
+- Want the scary version: `fiction/ep03-bleeding.md`. It is already open.
+- Wondering what happened to the APK: `android/apk-attempt.md`. Still dead.
+  That one is fine. Leave it dead.
 
 ## Quick facts
 
@@ -32,12 +34,21 @@ Shell    bash, prompt ~ $ (Termux) or # (proot)
 ```
 
 `whoami` prints `root`. It is lying. The kernel says uid `10317`.
+The kernel has stopped saying `10317`. The kernel has started saying your
+name.
 
 ## Scripts
 
 ```bash
-bash scripts/seance.sh     # read-only Termux:API "séance"
+bash scripts/seance.sh     # read-only. it is not read-only.
 sh   scripts/oc.sh         # launch OpenCode with a working editor
 ```
 
-Nothing here phones home. The fiction stays fiction.
+Nothing here phones home. It does not need to. It is already home.
+
+## Status
+
+```
+normal    -> freepy -> bleeding
+                        ^ you are here
+```
